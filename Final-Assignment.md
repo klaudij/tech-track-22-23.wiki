@@ -21,8 +21,10 @@
 - https://attackontitan.fandom.com/wiki/Timeline/Anime
 
 ### interesting visualizations
-On https://graphics.reuters.com i found this dataviz where they show many deaths there are while you scroll: https://graphics.reuters.com/HEALTH-CORONAVIRUS/DEATHS/xlbpgobgapq/index.html
+On https://graphics.reuters.com i found this dataviz where they show many deaths there are while you scroll. This could be a cool way to visualize the data from my first idea:
+https://graphics.reuters.com/HEALTH-CORONAVIRUS/DEATHS/xlbpgobgapq/index.html
 
+<br>
 For my 2e and 3rd idea i wanted to do something with a timeline, below i found some cool examples of different timelines:
 - https://pudding.cool/2020/10/photo-history/
 - https://codepen.io/knyttneve/full/bgvmma
