@@ -26,11 +26,14 @@ https://graphics.reuters.com/HEALTH-CORONAVIRUS/DEATHS/xlbpgobgapq/index.html
 
 <br>
 For my 2e and 3rd idea i wanted to do something with a timeline, below i found some cool examples of different timelines:
+
 - https://pudding.cool/2020/10/photo-history/
 - https://codepen.io/knyttneve/full/bgvmma
 - https://codepen.io/TylerBerry/full/LEzrXm
 
+<br>
 On ThePudding website i found intresting visualisation how they potrait a 'short history' of the past 100 years.
+
 - https://pudding.cool/2018/12/brief-history/ 
 
 (Via ThePudding) Like the way the page is scrolling. Could be a fun way to use this into the 'timeline' idea https://graphics.reuters.com/HEALTH-CORONAVIRUS/VACCINE/nmovabblmpa/
