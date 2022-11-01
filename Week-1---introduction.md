@@ -1,20 +1,6 @@
-# tech-track-22-23
+# week 1 Introduction
 
-# Procesverslag
-**Auteur:** Klaudija Miskovic
-
-
-Markdown is een simpele manier om HTML te schrijven.  
-Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
-
-
-
-<br>
-
-## week 1 Introduction
-
-<details >
-  <summary>wat er deze week is gedaan</summary>
+  <summary>wat ik deze week heb gedaan</summary>
   
   ### Maandag
   Tijdens de werkgroep hebben wij met een dummy api proberen data op te schonen: https://codepen.io/klaudij/pen/WNyeaGL?editors=1112
@@ -52,10 +38,11 @@ Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/a
   - https://thomaswilburn.github.io/viz-book/js-templates.html <br>
   - mijn hersenennn 🤓 <br>
   </details>
+
+
+ ### Vrijdag
+  Verder gespeeld met de codepen van donderdag : https://codepen.io/klaudij/pen/qBKEQyp?editors=1011
   
  
 
-  
-  
-  
-</details>
+ 
