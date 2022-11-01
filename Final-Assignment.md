@@ -1,13 +1,11 @@
-# Final Assignment
+# Research
 
-## Research
-
-### intresting subjects
+## intresting subjects
 - 1: Game of Thrones - deaths through all 8 seasons
 - 2: Marvel MCU timeline chronological order
 - 3: Attack on Titan timeline
 
-### datasets
+## datasets
 1: https://raw.githubusercontent.com/washingtonpost/data-game-of-thrones-deaths/master/game-of-thrones-deaths-data.csv from https://github.com/washingtonpost/data-game-of-thrones-deaths/blob/master/README.md
 
 2: for this data set i have to compile 2/3 different datasets i found online
@@ -20,7 +18,7 @@
 - https://www.slashfilm.com/915963/the-entire-attack-on-titan-timeline-explained/
 - https://attackontitan.fandom.com/wiki/Timeline/Anime
 
-### interesting visualizations
+## Interesting visualizations
 On https://graphics.reuters.com i found this dataviz where they show many deaths there are while you scroll. This could be a cool way to visualize the data from my first idea:
 https://graphics.reuters.com/HEALTH-CORONAVIRUS/DEATHS/xlbpgobgapq/index.html
 
