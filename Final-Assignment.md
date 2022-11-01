@@ -10,9 +10,10 @@
 ### datasets
 1: https://raw.githubusercontent.com/washingtonpost/data-game-of-thrones-deaths/master/game-of-thrones-deaths-data.csv from https://github.com/washingtonpost/data-game-of-thrones-deaths/blob/master/README.md
 
-2: for this data set i have to compile two different datasets i found online
+2: for this data set i have to compile 2/3 different datasets i found online
 - https://docs.google.com/spreadsheets/u/0/d/1u5cCkjDIdmtiC4_7L_3_pMGrnhYUGHO14fC4wq9X_f4/htmlview
 - https://docs.google.com/spreadsheets/u/0/d/1yeGRFBBm2HUVpR4ztg-ChrdItw6Q78WiSUGOH6IXxBs/htmlview#
+- https://docs.google.com/spreadsheets/u/0/d/1Xfe--9Wshbb3ru0JplA2PnEwN7mVawazKmhWJjr_wKs/htmlview
 
 3: sadly there is no pre-made dataset on this subject, so i will have to make my own dataset based on the following articles: 
 - https://www.slashfilm.com/915963/the-entire-attack-on-titan-timeline-explained/
@@ -20,6 +21,12 @@
 - https://attackontitan.fandom.com/wiki/Timeline/Anime
 
 ### interesting visualizations
+
+for my second and third idea i wanted to do something with a timeline, below i found some cool examples of different timelines:
+- https://pudding.cool/2020/10/photo-history/
+- https://codepen.io/knyttneve/full/bgvmma
+- https://codepen.io/TylerBerry/full/LEzrXm
+- 
 
 - Your initial research into (possible) visualization subjects.
 - Your findings in terms of (possible) datasets.
