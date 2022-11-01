@@ -22,13 +22,12 @@
 
 ### interesting visualizations
 
-for my second and third idea i wanted to do something with a timeline, below i found some cool examples of different timelines:
+For my 2e and 3rd idea i wanted to do something with a timeline, below i found some cool examples of different timelines:
 - https://pudding.cool/2020/10/photo-history/
 - https://codepen.io/knyttneve/full/bgvmma
 - https://codepen.io/TylerBerry/full/LEzrXm
-- 
 
-- Your initial research into (possible) visualization subjects.
-- Your findings in terms of (possible) datasets.
-- A listing of interesting visualizations and why these caught your eye.
+On ThePudding website i found intresting visualisation how they potrait a 'short history' of the past 100 years.
+- https://pudding.cool/2018/12/brief-history/ 
+
 
