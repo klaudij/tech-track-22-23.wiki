@@ -39,5 +39,6 @@ On ThePudding website i found intresting visualisation how they potrait a 'short
 
 
 # Final choice
+The subject I'm choosing for my final assignment is subject 1: Game of Thrones - deaths through all 8 seasons.
 
 
