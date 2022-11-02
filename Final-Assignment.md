@@ -37,3 +37,7 @@ On ThePudding website i found intresting visualisation how they potrait a 'short
 (Via ThePudding) Like the way the page is scrolling. Could be a fun way to use this into the 'timeline' idea https://graphics.reuters.com/HEALTH-CORONAVIRUS/VACCINE/nmovabblmpa/
 
 
+
+# Final choice
+
+
