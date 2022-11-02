@@ -1,11 +1,11 @@
-# Research
+# Research on possible subjects
 
-## intresting subjects
+## Intresting subjects
 - 1: Game of Thrones - deaths through all 8 seasons
 - 2: Marvel MCU timeline chronological order
 - 3: Attack on Titan timeline
 
-## datasets
+## Datasets
 1: https://raw.githubusercontent.com/washingtonpost/data-game-of-thrones-deaths/master/game-of-thrones-deaths-data.csv from https://github.com/washingtonpost/data-game-of-thrones-deaths/blob/master/README.md
 
 2: for this data set i have to compile 2/3 different datasets i found online
