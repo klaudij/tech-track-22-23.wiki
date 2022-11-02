@@ -1,18 +1,18 @@
-# week 1 Introduction
+# week 1
 
-  <summary>wat ik deze week heb gedaan</summary>
+  <summary>Week 1 was more of an introduction to the course and to JS.</summary>
   
-  ### Maandag
-  Tijdens de werkgroep hebben wij met een dummy api proberen data op te schonen: https://codepen.io/klaudij/pen/WNyeaGL?editors=1112
+  ### Monday
+During class we played with a dummy API and tried to clean up the data. You can find my codepen ---> https://codepen.io/klaudij/pen/WNyeaGL?editors=1112
 
 
-  ### Dinsdag
-  Het uitgewerkte huiswerk van dinsdag is op mijn codepen te vinden : https://codepen.io/klaudij/pen/RwJwgpE?editors=1111
+  ### Tuesday
+  The homework for Tuesday can be found on my codepen ---> https://codepen.io/klaudij/pen/RwJwgpE?editors=1111
   
-  #### Bronnen:
+  #### Sources:
   <details>
-  <summary>Bronnen dat mij geholpen hebben bij de opdrachten:</summary>
-  - klasgenoten 😤 <br>
+  <summary>Sources that helped me get through this homework:</summary>
+  - Classmates 😤 <br>
   - https://www.freecodecamp.org/news/how-to-convert-a-string-to-a-number-in-javascript/ <br>
   - https://stackoverflow.com/questions/4437916/how-to-convert-all-elements-in-an-array-to-integer-in-javascript <br>
   - https://stackoverflow.com/questions/1026069/how-do-i-make-the-first-letter-of-a-string-uppercase-in-javascript <br>
@@ -21,27 +21,27 @@
   - https://github.com/cmda-tt/course-22-23/tree/main/week-1 <br>
   </details>
   
-  ### Woensdag
-  Tijdens de werkgroep hebben wij met SVG gewerkt door middel van een emoji na te maken van scratch met svg codes: https://codepen.io/klaudij/pen/ZERYbZy?editors=1010
+  ### Wednesday
+During todays class we had a lecture about SVG and got the time to play with SVG by trying to recreate an emoji ---> https://codepen.io/klaudij/pen/ZERYbZy?editors=1010
 
 
 
-  ### Donderdag
-  Het uitgewerkte huiswerk van donderdag is op mijn codepen te vinden : https://codepen.io/klaudij/pen/qBKEQyp?editors=1011
+  ### Thursday
+  The homework for Thursday can be found on my codepen --> https://codepen.io/klaudij/pen/qBKEQyp?editors=1011
   
-  #### Bronnen:
+  #### Sources:
   <details>
-  <summary>Bronnen dat mij geholpen hebben bij de opdrachten:</summary>
-  - klasgenoten 😤 <br>
-  -  https://www.valentinog.com/blog/html-table/ <br>
+  <summary>Sources that helped me get through this homework:</summary>
+  - Classmates 😤 <br>
+  - https://www.valentinog.com/blog/html-table/ <br>
   - https://github.com/cmda-tt/course-22-23/tree/main/week-1 <br>
   - https://thomaswilburn.github.io/viz-book/js-templates.html <br>
-  - mijn hersenennn 🤓 <br>
+  - My brains (had a big brain moment) 🤓 <br>
   </details>
 
 
- ### Vrijdag
-  Verder gespeeld met de codepen van donderdag : https://codepen.io/klaudij/pen/qBKEQyp?editors=1011
+ ### Friday
+  tried to upgrade my homework from Thursday ---> https://codepen.io/klaudij/pen/qBKEQyp?editors=1011
   
  
 
