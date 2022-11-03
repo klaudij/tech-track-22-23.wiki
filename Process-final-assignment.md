@@ -14,7 +14,7 @@ Thanks to the code below i found the [hosted API for getting your google sheets 
 		.then(data => {
 					`
 
-I first tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111) and it worked (^o^)
+First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111) to see if worked. Once this worked i started playing around and prepping some data for the next steps.(^o^)
 
 <details>
 <summary> Scources i used/found</summary>
