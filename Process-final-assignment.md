@@ -30,3 +30,4 @@ I first tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMw
 
 
 ## Data
+After playing around the data on my [codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111), i transferred everything into my Boiler Plate ლ(´ڡ`ლ)
