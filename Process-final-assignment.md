@@ -31,3 +31,57 @@ First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe
 
 # - Data in boiler plate
 After playing around the data on my [codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111), i transferred everything into my Boiler Plate ლ(´ڡ`ლ)
+
+```
+const newArray = data.map(i => {
+  return {
+    order: i.order,
+    season: i.season,
+    character_killed: i.character_killed,
+    allegiance: i.allegiance
+  }
+}).filter (i => {
+  return i.season <= "1";
+})
+
+
+const totalDeath = newArray.map(i => {
+  return i.order
+})
+
+function totalDeathOne(){
+  let div = document.querySelector('.deaths')
+  let newElement = document.createElement('h2');
+  newElement.textContent = "total deaths in season 1: " + lastDigit;
+  div.appendChild(newElement);
+}
+totalDeathOne();
+
+  function generateTable() {
+    /* Continue using the code from thursday-1.js */
+    let table = document.querySelector('table'); 
+    let tHeading = document.querySelector('thead tr'); 
+    let tBody = document.querySelector('tbody') 
+
+
+     Object.keys(newArray[0]).forEach(i => {
+        let newElement = document.createElement('th');
+        newElement.textContent = i;
+        tHeading.appendChild(newElement);
+     })
+
+
+    newArray.forEach(i => {
+      let tr = document.createElement('tr');
+      tBody.appendChild(tr);
+
+      for (const [j, k] of Object.entries(i)) {
+              let td = document.createElement('td');
+              td.textContent = k; 
+              tr.appendChild(td) 
+      }
+    })
+}
+
+generateTable()
+```
