@@ -8,11 +8,12 @@ So i used this method to convert the csv string into a JSON file. With help of t
 Next i exported the csv.file into google sheets. 
 
 Thanks to the code below i found the [hosted API for getting your google sheets as JSON](https://github.com/benborgers/opensheet#readme) i could fetch the data:
-`	
+```
 	fetch('https://opensheet.elk.sh/1tO9SS1f9RQZ0Ay0BmkczJVkCxWcAhzGtcSDpzheKTZI/responses')
 		.then(res => res.json())
 		.then(data => {
-					`
+```
+
 
 First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111) to see if worked. Once this worked i started playing around and prepping some data for the next steps.(^o^)
 
