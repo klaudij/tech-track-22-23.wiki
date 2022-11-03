@@ -7,13 +7,14 @@ The data that i found is a csv string. I started looking into how i could downlo
 So i used this method to convert the csv string into a JSON file. With help of this converter i also downloaded the csv file.
 Next i exported the csv.file into google sheets. 
 
-Thanks to the code below i found the [hosted API for getting your google sheets as JSON](https://github.com/benborgers/opensheet#readme) :
+Thanks to the code below i found the [hosted API for getting your google sheets as JSON](https://github.com/benborgers/opensheet#readme) i could fetch the data:
 `	
 	fetch('https://opensheet.elk.sh/1tO9SS1f9RQZ0Ay0BmkczJVkCxWcAhzGtcSDpzheKTZI/responses')
 		.then(res => res.json())
 		.then(data => {
 					`
 
+I first tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111) and it worked (^o^)
 
 <details>
 <summary> Scources i used/found</summary>
@@ -26,3 +27,6 @@ Thanks to the code below i found the [hosted API for getting your google sheets 
 
 - google sheets to json ---> https://github.com/benborgers/opensheet#readme
 </details>
+
+
+## Data
