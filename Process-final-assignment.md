@@ -33,6 +33,8 @@ First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe
 ## - Data in boiler plate
 After playing around the data on my [codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111), i transferred everything into my Boiler Plate ლ(´ڡ`ლ)
 
+<details><summary> See codes</summary>
+
 ```
 const newArray = data.map(i => {
   return {
@@ -85,10 +87,16 @@ totalDeathOne();
 }
 
 generateTable()
+
 ```
+
+</details>
 
 # - Prepping data
 Next i started prepping my data by creating a new array with only what's necessary. And from here i created a new array with only the deaths from season 1. 
+
+<details><summary>Open codes</summary>
+
 ```
 const allDeathsArray = data.map(i => {
   return {
@@ -106,4 +114,34 @@ console.log(deathsSeason1Array);
 
 ```
 
-With my `deathsSeason1Array` array 
+</details>
+
+With my `deathsSeason1Array` array (for now) i could start generating divs in the HTML with each their own color based on the allegiance. Therefore i wrote a function 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻
+
+
+
+<details><summary>Open to see function</summary>
+
+```
+function generateCircle() {
+  let area = document.querySelector('.theDead');
+
+  deathsSeason1Array.forEach(i => {
+    let oneDeath = document.createElement('div');
+    oneDeath.classList.add('personWhoDied');  
+
+    if (i.allegiance === 'House Lannister'){
+      oneDeath.style.backgroundColor = "#FFD200";
+    }
+
+    area.appendChild(oneDeath);
+    // console.log(area);
+  })
+
+}
+generateCircle();
+
+```
+
+</details>
+
