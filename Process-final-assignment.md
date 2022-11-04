@@ -170,3 +170,7 @@ totalDeathOne(lastDigit);
 ```
 
 </details>
+
+## Installing SASS
+I worked with SASS before so i used the opportunity to install this to my package.JSON. to expand my SASS knowledge 
+`npm install node-sass`
