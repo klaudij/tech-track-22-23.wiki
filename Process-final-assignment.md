@@ -30,7 +30,7 @@ First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe
 </details>
 
 
-# - Data in boiler plate
+## - Data in boiler plate
 After playing around the data on my [codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111), i transferred everything into my Boiler Plate ლ(´ڡ`ლ)
 
 ```
@@ -86,3 +86,24 @@ totalDeathOne();
 
 generateTable()
 ```
+
+# - Prepping data
+Next i started prepping my data by creating a new array with only what's necessary. And from here i created a new array with only the deaths from season 1. 
+```
+const allDeathsArray = data.map(i => {
+  return {
+    order: i.order,
+    season: i.season,
+    character_killed: i.character_killed,
+    allegiance: i.allegiance
+  }
+})
+
+const deathsSeason1Array = allDeathsArray.filter (i => {
+  return i.season <= "1";
+})
+console.log(deathsSeason1Array);
+
+```
+
+With my `deathsSeason1Array` array 
