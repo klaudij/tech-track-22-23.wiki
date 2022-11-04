@@ -98,7 +98,7 @@ Next i started prepping my data by creating a new array with only what's necessa
 <details><summary>Open codes</summary>
 
 ```
-const allDeathsArray = data.map(i => {
+const allDeathsArray = data.map(i => { 
   return {
     order: i.order,
     season: i.season,
@@ -116,7 +116,7 @@ console.log(deathsSeason1Array);
 
 </details>
 
-With my `deathsSeason1Array` array (for now) i could start generating divs in the HTML with each their own color based on the allegiance. Therefore i wrote a function 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻
+With my `deathsSeason1Array` array (for now) i could start generating divs in the HTML with each their own color based on the allegiance. With a little help i wrote a function 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻 👇🏻
 
 
 
@@ -145,3 +145,28 @@ generateCircle();
 
 </details>
 
+
+slmsmlsmls
+<details><summary>See code</summary>
+
+```
+// GET LAST DIGIT OF TOTAL DEATHS///
+const totalDeath = allDeathsArray.map(i => {
+  return i.order
+})
+const lastDigit = totalDeath.slice(-1).pop(); 
+
+
+/// SHOWING TOTAL DEATHS IN HTML TEXT ///
+function totalDeathOne(i){
+  let div = document.querySelector('.deaths')
+  let newElement = document.createElement('h2');
+  newElement.textContent = "total deaths throughout the show: " + i;
+  div.appendChild(newElement);
+}
+totalDeathOne(lastDigit);
+
+
+```
+
+</details>
