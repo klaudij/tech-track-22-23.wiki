@@ -29,8 +29,10 @@ First tried fetching data [on my codepen](https://codepen.io/klaudij/pen/dyKMwBe
 - google sheets to json ---> https://github.com/benborgers/opensheet#readme
 </details>
 
+<br>
 
-## - Data in boiler plate
+**Data in boiler plate**
+
 After playing around the data on my [codepen](https://codepen.io/klaudij/pen/dyKMwBe?editors=1111), i transferred everything into my Boiler Plate ლ(´ڡ`ლ)
 
 <details><summary> See codes</summary>
