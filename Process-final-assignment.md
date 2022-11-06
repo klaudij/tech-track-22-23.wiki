@@ -130,12 +130,15 @@ With my `deathsSeason1Array` array (for now) i could start generating divs in th
 
 ```
 function generateCircle() {
+  ///Calling the div where i'll generate the circles and put this in a variable
   let area = document.querySelector('.theDead');
 
+  ///Looping though the array and for each object creating a div with a class
   deathsSeason1Array.forEach(i => {
     let oneDeath = document.createElement('div');
     oneDeath.classList.add('personWhoDied');  
-
+   
+    ///Adding colors based on their allegiance
     if (i.allegiance === 'House Lannister'){
       oneDeath.style.backgroundColor = "#D55656";
     }
@@ -176,6 +179,7 @@ function generateCircle() {
       oneDeath.style.backgroundColor = "#FFD200";
     }
 
+    ///Creating a div for showing more info when hovering on 'oneDeath'
     let moreInfoHtml = ` 
     <div class="moreInfo">
       <p>Death #${i.order}</p>
@@ -187,12 +191,14 @@ function generateCircle() {
       <p><strong>Method: </strong>${i.method}</p>
     </div>`;
 
-
+    ///Parses the 'moreInfo' div as HTML inside the 'oneDeath' div.
     oneDeath.insertAdjacentHTML('beforeend', moreInfoHtml);
+    /// Adds the generated circles to the end of the list of the div 'area'.
     area.appendChild(oneDeath);
   })
 
 }
+///Calling the function
 generateCircle();
 
 ```
@@ -200,7 +206,7 @@ generateCircle();
 </details>
 
 
-Below os the code i wrote for showing total deaths through all 8 seasons in HTML
+Below is the code i wrote for showing total deaths through all 8 seasons in HTML
 <details><summary>See code</summary>
 
 ```
