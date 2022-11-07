@@ -234,5 +234,7 @@ totalDeathOne(lastDigit);
 </details>
 With some styling it now looks like this👇🏻👇🏻👇🏻:
 <br>
-<img width="502" alt="Screenshot 2022-11-06 at 12 55 36 PM" src="https://user-images.githubusercontent.com/89772847/200169208-0b18b944-e211-4860-8885-35d223b090a3.png">
+<img width="502" alt="Screenshot 2022-11-07 at 5 42 43 PM" src="https://user-images.githubusercontent.com/89772847/200369357-488539df-950b-40eb-b9fd-025b4fda6df3.png">
 
+
+All credits to [a fellow Game Of Thrones fan](https://github.com/Rhut-virani/Game_Of_Thrones) for the font and background idea :)
