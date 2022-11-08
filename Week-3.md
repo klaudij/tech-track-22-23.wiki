@@ -114,6 +114,73 @@ During the freeCodeCamp exercises i made the following graphs
 
 ```
 
+- Using pre-defined scale to place elements (in this case a scatter plot)
+<img width="300" alt="Screenshot 2022-11-08 at 1 57 04 PM" src="https://user-images.githubusercontent.com/89772847/200570915-a32a713e-1b63-44c4-8484-c2fae90c34f7.png">
+
+<details><summary>Open to see code</summary>
+
+```
+    const dataset = [
+                  [ 34,     78 ],
+                  [ 109,   280 ],
+                  [ 310,   120 ],
+                  [ 79,   411 ],
+                  [ 420,   220 ],
+                  [ 233,   145 ],
+                  [ 333,   96 ],
+                  [ 222,    333 ],
+                  [ 78,    320 ],
+                  [ 21,   123 ]
+                ];
+
+    const w = 500;
+    const h = 500;
+    const padding = 60;
+
+    /// Pre-defined scales
+    ///The domain() and range() methods set these values for the scale. Both methods take an array of at least two elements as an argument.
+    ///Uses the d3.max and d3.min functions to find minimum and maximum values in the dataset
+    const xScale = d3.scaleLinear()
+                     .domain([0, d3.max(dataset, (d) => d[0])])
+                     .range([padding, w - padding]);
+
+    const yScale = d3.scaleLinear()
+                     .domain([0, d3.max(dataset, (d) => d[1])])
+                     .range([h - padding, padding]);
+
+
+    const svg = d3.select("body")
+                  .append("svg")
+                  .attr("width", w)
+                  .attr("height", h);
+
+    svg.selectAll("circle")
+       .data(dataset)
+       .enter()
+       .append("circle")
+       // To place the circles on place based on data
+       .attr("cx", (d) => xScale(d[0]))
+       .attr("cy", (d) => yScale(d[1]))
+       .attr("r", 5)
+
+
+       
+
+    svg.selectAll("text")
+       .data(dataset)
+       .enter()
+       .append("text")
+       .text((d) =>  (d[0] + ", "
+ + d[1]))
+       // To place labels on place based on data
+       .attr("x", (d) => xScale(d[0] + 10)) ///The labels should be offset to the right of the dots. To do this, add 10 units to the x data value before passing it to the xScale
+       .attr("y", (d) => yScale(d[1]))
+
+
+```
+
+</details>
+
 After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions. If you have an array with a bunch of numbers, you can find the min and max with `d3.min(exampleData) & d3.max(exampleData)`
 
 The callback function (example: `.attr("x", (d, i) => i * 30)`) is still something i struggle to understand now and then. 
