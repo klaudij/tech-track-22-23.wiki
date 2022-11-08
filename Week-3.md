@@ -8,15 +8,9 @@ During the freeCodeCamp exercises i made the following graphs
  
 <img width="311" alt="Screenshot 2022-11-08 at 1 17 35 PM" src="https://user-images.githubusercontent.com/89772847/200561937-9154254b-5f73-4326-a9da-c178836c3d23.png">
 
-<details> <summary> Open to see the code </summary
+<details> <summary> Open to see the code </summary>
+
 ```
-<style>
-  .bar:hover {
-    fill: brown;
-  }
-</style>
-<body>
-  <script>
     const dataset = [12, 31, 22, 17, 25, 18, 29, 14, 9];
 
     const w = 500;
@@ -48,11 +42,19 @@ During the freeCodeCamp exercises i made the following graphs
        .attr("x", (d, i) => i * 30)
        .attr("y", (d, i) => h - (d * 3 + 3))
 
-  </script>
-</body>
-
 ```
 
-</details
+</details>
 
-meanwhile i have also used D3 in my own project. 
+
+
+
+After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions.
+
+The callback function (example: `.attr("x", (d, i) => i * 30)`) is still something i struggle to understand now and then. 
+
+
+
+
+
+After the exercises i also tried to add some D3 into my own project by changing some function what i made into D3.
