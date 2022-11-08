@@ -114,8 +114,10 @@ During the freeCodeCamp exercises i made the following graphs
 
 ```
 
-- Using pre-defined scale to place elements (in this case a scatter plot)
-<img width="300" alt="Screenshot 2022-11-08 at 1 57 04 PM" src="https://user-images.githubusercontent.com/89772847/200570915-a32a713e-1b63-44c4-8484-c2fae90c34f7.png">
+- Using pre-defined scale to place elements (in this case a scatter plot) + Axes
+<img width="330" alt="Screenshot 2022-11-08 at 2 10 35 PM" src="https://user-images.githubusercontent.com/89772847/200573497-e5bfad7c-6005-461c-9563-6f3161679229.png">
+
+
 
 <details><summary>Open to see code</summary>
 
@@ -175,6 +177,24 @@ During the freeCodeCamp exercises i made the following graphs
        // To place labels on place based on data
        .attr("x", (d) => xScale(d[0] + 10)) ///The labels should be offset to the right of the dots. To do this, add 10 units to the x data value before passing it to the xScale
        .attr("y", (d) => yScale(d[1]))
+
+
+    /// Defining the Axes
+    ///D3 has two methods, axisLeft() and axisBottom(), to render the y-axis and x-axis, respectively.
+    ///an axis is just a straight line when it's rendered. Because it is a simple shape, using g works.
+    ///The last step is to apply a transform attribute to position the axis on the SVG canvas in the right place. Otherwise, the line would render along the border of SVG canvas and wouldn't be visible.
+    ///SVG supports different types of transforms, but positioning an axis needs translate. When it's applied to the g element, it moves the whole group over and down by the given amounts
+    const xAxis = d3.axisBottom(xScale);
+    const yAxis = d3.axisLeft(yScale);
+
+    svg.append("g") ///the g element. The g stands for group.
+       .attr("transform", "translate(0," + (h - padding) + ")")
+       .call(xAxis);
+
+      svg.append("g")
+       .attr("transform", "translate(" + padding + ",0)")
+       .call(yAxis)
+
 
 
 ```
