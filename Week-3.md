@@ -206,7 +206,23 @@ After working through the basics of D3, i'ts kind of easier to use in some ways.
 The callback function (example: `.attr("x", (d, i) => i * 30)`) is still something i struggle to understand now and then. 
 
 
-
-
-
+<br>
+<br>
 After the exercises i also tried to add some D3 into my own project by changing some function what i made into D3.
+
+```
+/// SHOWING TOTAL DEATHS IN HTML TEXT ///
+function showTotalDeaths(i){
+  ///WITHOUT D3
+  // let div = document.querySelector('.deaths')
+  // let newElement = document.createElement('h2');
+  // newElement.textContent = "total deaths throughout the show: " + i;
+  // div.appendChild(newElement);
+
+  /// WITH D3
+  d3.select(".deaths")///method selects one element from the document
+  .append("h2") ///It appends an HTML node to a selected item, and returns a handle to that node.
+  .text("total deaths throughout the show: " + i);///method either sets the text of the selected node, or gets the current text.
+}
+showTotalDeaths(lastDigit);
+```
