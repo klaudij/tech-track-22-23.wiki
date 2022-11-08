@@ -4,7 +4,7 @@ In today's class we started the introduction with D3. With the information from 
 
   ### Tuesday
 During the freeCodeCamp exercises i made the following graphs
-- Bar Chart
+- Bar Chart with a hover and a tooltip
  
 <img width="311" alt="Screenshot 2022-11-08 at 1 17 35 PM" src="https://user-images.githubusercontent.com/89772847/200561937-9154254b-5f73-4326-a9da-c178836c3d23.png">
 
@@ -46,7 +46,59 @@ During the freeCodeCamp exercises i made the following graphs
 
 </details>
 
+<br>
 
+- Scatter plot circles with labels
+<img width="310" alt="Screenshot 2022-11-08 at 1 35 36 PM" src="https://user-images.githubusercontent.com/89772847/200565443-9f379e55-05ea-447e-a7e0-293f68a07a94.png">
+
+
+<details><summary>Open to see code</summary>
+
+```
+    const dataset = [
+                  [ 34,    78 ],
+                  [ 109,   280 ],
+                  [ 310,   120 ],
+                  [ 79,    411 ],
+                  [ 420,   220 ],
+                  [ 233,   145 ],
+                  [ 333,   96 ],
+                  [ 222,   333 ],
+                  [ 78,    320 ],
+                  [ 21,    123 ]
+                ];
+
+
+    const w = 500;
+    const h = 500;
+
+    const svg = d3.select("body")
+                  .append("svg")
+                  .attr("width", w)
+                  .attr("height", h);
+
+    svg.selectAll("circle")
+       .data(dataset)
+       .enter()
+       .append("circle")
+       .attr("cx", (d, i) => d[0])
+       .attr("cy", (d, i) => h - d[1])
+       .attr("r", 5);
+
+    svg.selectAll("text")
+       .data(dataset)
+       .enter()
+       .append("text")
+       // Add your code below this line
+       .attr("x", (d) => d[0] + 5)
+       .attr("y", (d) => h - d[1])
+       .text((d) => (d[0] + ", " + d[1]))
+
+
+
+```
+
+</details>
 
 
 After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions.
