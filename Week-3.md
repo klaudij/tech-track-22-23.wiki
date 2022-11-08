@@ -100,6 +100,19 @@ During the freeCodeCamp exercises i made the following graphs
 
 </details>
 
+<br>
+
+- Creating linear scale
+
+```
+    const scale = d3.scaleLinear(); ///.scaleLinear() usually used with quantitative data
+    const output = scale(50); // Call scale with an argument here
+
+    d3.select("body")
+      .append("h2")
+      .text(output);
+
+```
 
 After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions.
 
