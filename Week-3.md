@@ -114,7 +114,7 @@ During the freeCodeCamp exercises i made the following graphs
 
 ```
 
-After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions.
+After working through the basics of D3, i'ts kind of easier to use in some ways. With D3, it automatically loops through all your data without using a `forEach.` You can easily create new elements and put classes on them for the styling or even add the styling with `.style() `or `.attr()` functions. If you have an array with a bunch of numbers, you can find the min and max with `d3.min(exampleData) & d3.max(exampleData)`
 
 The callback function (example: `.attr("x", (d, i) => i * 30)`) is still something i struggle to understand now and then. 
 
