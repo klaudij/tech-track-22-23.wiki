@@ -226,3 +226,76 @@ function showTotalDeaths(i){
 }
 showTotalDeaths(lastDigit);
 ```
+<br>
+<img width="600" alt="Screenshot 2022-11-08 at 2 10 35 PM" src="https://user-images.githubusercontent.com/89772847/200595859-3566d452-2689-4bee-b88e-df0eee262462.png">
+<br>
+The only problem i have now is that the tooltip only appears when hovering on the first circle, and the data isn't loading..
+<br><br>
+<details><summary>Open to see code for generating a div for each death</summary>
+
+```
+/// Generating circles by appending them into the .theDead div.
+d3.select(".theDead").selectAll("div")
+    .data(deathsSeason1Array)
+    .enter()
+    .append("div")
+    .attr("class", "personWhoDied")
+    .style("background-color", (i) => {
+         if (i.allegiance === 'House Lannister'){
+            return "#D55656";
+          }
+          if (i.allegiance === 'House Stark') {
+            return "#8F8582";
+          }
+          if (i.allegiance === 'Dothraki') {
+            return "#9B6F46";
+          }
+          if (i.allegiance === 'Night’s Watch') {
+            return "#363636";
+          }
+          if (i.allegiance === 'House Royce, Night’s Watch') {
+            return "#D28C47";
+          }
+          if (i.allegiance === 'None') {
+            return "#99BAC7";
+          }
+          if (i.allegiance === 'House Arryn') {
+            return "#3183B4";
+          }
+          if (i.allegiance === 'Free Folk') {
+            return "#AEE6E6";
+          }
+          if (i.allegiance === 'House Clegane') {
+            return "#363636";
+          }
+          if (i.allegiance === 'Smallfolk') {
+            return "#999999";
+          }
+          if (i.allegiance === 'House Egen') {
+            return "red";
+          }
+          if (i.allegiance === 'House Targaryen') {
+            return "#9A0400";
+          }
+          if (i.allegiance === 'House Baratheon of King’s Landing') {
+            return "#FFD200";
+          }
+    })
+
+    ///Adding. tooltip. Here is define the general features by giving it a class.
+    /// It's visibility is set to "hidden". OS we don't see it by default
+    var toolTip = d3.select(".personWhoDied")
+        .append("div")
+        .attr("class", "toolTip")
+        .style("visibility", "hidden")
+        .html("<p>Death #${i.order}</p> <h2>${i.character_killed}</h2><p><strong>Allegiance: </strong>${i.allegiance}</p><p><strong>Where: </strong>${i.location}</p><p><strong>When: </strong>season ${i.season}, episode ${i.episode}</p><p><strong>Killer: </strong>${i.killer}</p><p><strong>Method: </strong>${i.method}</p></div>")
+  
+    ///
+    d3.select(".personWhoDied")
+        .on("mouseover", function(){return toolTip.style("visibility", "visible");})
+        .on("mouseout", function(){return toolTip.style("visibility", "hidden");});
+
+```
+
+</details>
+
