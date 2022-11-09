@@ -1,8 +1,11 @@
-  ### Monday
+  ## Monday
 In today's class we started the introduction with D3. With the information from the slides and some example codes from the teacher i made a little graph from my Game Of Thrones data. In the graph you can see the total deaths from different allegiance in season 1. ---> https://codepen.io/klaudij/pen/MWXbWNX?editors=1111
   
 
-  ### Tuesday
+  ## Tuesday
+<details> <summary>Open to see more</summary>
+<br>
+
 During the freeCodeCamp exercises i made the following graphs
 - Bar Chart with a hover and a tooltip
  
@@ -298,4 +301,106 @@ d3.select(".theDead").selectAll("div")
 ```
 
 </details>
+
+
+</details>
+
+## Experimenting with D3
+I have been browsing through the D3 library and found something cool and wanted it to try it out for my own project. Each circle re-presents a death in season one, and the color is based on their allegiance.
+
+<br>
+<img width="300" alt="Screenshot 2022-11-09 at 11 51 56 AM" src="https://user-images.githubusercontent.com/89772847/200811770-fa358c39-bafa-4720-8b51-ee5d7a31ce4f.png">
+<img width="300" alt="Screenshot 2022-11-09 at 11 52 28 AM" src="https://user-images.githubusercontent.com/89772847/200811837-8342ad09-163b-495c-bd4d-4cae87717839.png">
+
+<details><summary>Open to see code</summary>
+
+```
+// set the dimensions and margins of the graph
+var width = 600
+var height = 400
+
+
+// append the svg object to the body of the page
+var svg = d3.select("#my_dataviz")
+  .append("svg")
+    .attr("width", 600)
+    .attr("height", 400)
+
+
+// Initialize the circle: all located at the center of the svg area
+var node = svg.append("g")
+  .selectAll("circle")
+  .data(deathsSeason1Array)
+  .enter()
+  .append("circle")
+    .attr("r", 12)
+    .attr("cx", width / 2)
+    .attr("cy", height / 2)
+    .style("fill", (i) => {
+      if (i.allegiance === 'House Lannister'){
+        return "#D55656";
+      }
+      if (i.allegiance === 'House Stark') {
+        return "#8F8582";
+      }
+      if (i.allegiance === 'Dothraki') {
+        return "#9B6F46";
+      }
+      if (i.allegiance === 'Night’s Watch') {
+        return "#363636";
+      }
+      if (i.allegiance === 'House Royce, Night’s Watch') {
+        return "#D28C47";
+      }
+      if (i.allegiance === 'None') {
+        return "#99BAC7";
+      }
+      if (i.allegiance === 'House Arryn') {
+        return "#3183B4";
+      }
+      if (i.allegiance === 'Free Folk') {
+        return "#AEE6E6";
+      }
+      if (i.allegiance === 'House Clegane') {
+        return "#363636";
+      }
+      if (i.allegiance === 'Smallfolk') {
+        return "#999999";
+      }
+      if (i.allegiance === 'House Egen') {
+        return "red";
+      }
+      if (i.allegiance === 'House Targaryen') {
+        return "#9A0400";
+      }
+      if (i.allegiance === 'House Baratheon of King’s Landing') {
+        return "#FFD200";
+      }
+    })
+
+    // Features of the forces applied to the nodes:
+var simulation = d3.forceSimulation()
+.force("center", d3.forceCenter().x(width / 2).y(height / 2)) // Attraction to the center of the svg area
+.force("charge", d3.forceManyBody().strength(0.5)) // Nodes are attracted one each other of value is > 0
+.force("collide", d3.forceCollide().strength(.01).radius(30).iterations(1)) // Force that avoids circle overlapping
+
+
+// Apply these forces to the nodes and update their positions.
+// Once the force algorithm is happy with positions ('alpha' value is low enough), simulations will stop.
+simulation
+    .nodes(deathsSeason1Array)
+    .on("tick", function(d){
+      node
+          .attr("cx", function(d){ return d.x; })
+          .attr("cy", function(d){ return d.y; })
+    });
+
+
+
+```
+</details>
+
+
+source of code:
+- https://d3-graph-gallery.com/graph/circularpacking_basic.html
 
