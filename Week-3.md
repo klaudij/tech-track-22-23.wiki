@@ -518,11 +518,11 @@ For today i tried adding a tooltip for the icons. With some help from the teache
 <details><summary>Open to see tooltip code</summary>
 
 ```   
-       //Als je muis over een <circle> beweegt, maken we de
+       //Als je muis over een poppetje beweegt, maken we de
        //tooltip <div> zichtbaar en vullen deze met onze data
        //D3 geeft je twee parameters mee voor events, die we
-       //hier e en d hebben genoemd. E bevat alle gegevens
-       //die je in elk javascript event krijgt, d bevat de data
+       //hier e en i hebben genoemd. E bevat alle gegevens
+       //die je in elk javascript event krijgt, i bevat de game of thrones data
        //die gekoppeld is aan dit element
       .on("mouseover", (e, i) => d3
         .select("#tooltip")
@@ -531,15 +531,14 @@ For today i tried adding a tooltip for the icons. With some help from the teache
         .style("opacity", 1)
         .text(`Death #${i.order} ` + `${i.character_killed} ` + `Allegiance: ${i.allegiance} ` + `Where: ${i.location} ` + `When: season ${i.season}, episode ${i.episode} ` + `Killer: ${i.killer} ` + `Method: ${i.method} `)
       )
-       //Als je muis beweegt over de <circle> passen we de positie
-       //van de tooltip <div> aan. We tellen er 15 pixels bij op,
-       //want we willen de tooltip naast je cursor en niet er onder
+       //Als je muis beweegt over de poppetje passen we de positie
+       //van de tooltip <div> aan. we halen er pixel vanaf want de tooltip moet boven het poppetje staan,
       .on("mousemove", (e) => d3
         .select("#tooltip")
         .style("left", (e.pageX - 200) + "px")
         .style("top", (e.pageY - 60) + "px")
       )
-       //Als de muis weer buiten de <circle> beweegt, dan verbergen
+       //Als de muis weer buiten de poppetje beweegt, dan verbergen
        //we de tooltip <div> weer
       .on("mouseout", (e) => d3.select("#tooltip").style("opacity", 0));
 
