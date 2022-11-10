@@ -512,8 +512,14 @@ The colored icons are the ones based on the dataset. The black ones are generate
 For today i tried adding a tooltip for the icons.
 
 
-I also added a sword svg with an animation.
+I also added a sword svg with a fun animation.
+
+![Screenshot 2022-11-10 at 4 42 07 PM](https://user-images.githubusercontent.com/89772847/201139861-bf9e775c-91cd-4405-a1ce-c90a2ed906a5.png)
+![Screenshot 2022-11-10 at 4 42 12 PM](https://user-images.githubusercontent.com/89772847/201139926-0d120241-9890-44bc-b5be-c36a2224f199.png)
+
+
 All credits to ---> https://codepen.io/hexagoncircle/pen/ExjwZZg?editors=1100 
+
 
 
 
