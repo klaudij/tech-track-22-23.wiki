@@ -404,3 +404,102 @@ simulation
 source of code:
 - https://d3-graph-gallery.com/graph/circularpacking_basic.html
 
+
+## Wednesday & Thursday
+On Wednesday i have been trying to generate icons in a svg instead of div circles with d3. This worked but the only problem was that the icons only generated in one straight line. This ain't going to work when you end up with almost 7000 icons. 
+I ended up asking for help and got an example code on how i could make rows and columns in which the icons could generate. [link to codepen](https://codepen.io/vijnv/pen/VwzqKpG)
+
+
+<img width="600" alt="Screenshot 2022-11-09 at 11 52 28 AM" src="https://user-images.githubusercontent.com/89772847/201102280-87f4f5b1-9f88-4b1a-8787-c4733a421b49.png">
+
+<details><summary>Open to see code</summary>
+
+```
+
+    /// SETTING HOW MANY ICONS I WANT ON THE ROWS AND COLUMNS
+    /// SETTING A WIDTH AND HEIGHT
+    const numCols = 60;
+    const numRows = 21;
+    const width = 800;
+    const height = 800;
+
+    /// SCALEBAND FUNCTION
+    const yScale = d3.scaleBand()
+        .range([0, width])
+        .domain(d3.range(numRows))
+
+    const xScale = d3.scaleBand()
+            .range([0, height])
+            .domain(d3.range(numCols))
+
+    /// D3 CALCULATES HOW MANY OF THE ICONS FIT INSIDE THE SVG BASED ON THE GIVIN WIDTH & HEIGHT AND ROWS AND COLUMNS      
+    const gridData = d3.range(numCols*numRows)
+
+    console.log("gridData:", gridData)
+
+    /// MAKING A VARIABLE FOR THE SPECIFIC SVG WE WANT TO USE
+    const svg = d3.select("svg")
+                    .attr("class", "person")
+                    .attr("width", width)
+                    .attr("height", height)
+
+    /// GENERATING THE ICONS (USE) INSIDE THE SVG  
+    svg.selectAll(".person")
+      .data(gridData)
+      .enter()
+      .append("use")
+      .attr("href", "#icon")
+      .attr('x', d => xScale(d % numCols))
+      .attr('y', d => yScale(Math.floor(d/numCols)))
+      .data(deathsSeason1Array) /// LOADING DATA FROM MY DATASET
+      .style("fill", (i) => {  /// EVERY ALLEGIANCE HAS ITS OWN COLOR
+          if (i.allegiance === 'House Lannister'){
+              return "#D55656";
+            }
+            if (i.allegiance === 'House Stark') {
+              return "#8F8582";
+            }
+            if (i.allegiance === 'Dothraki') {
+              return "#9B6F46";
+            }
+            if (i.allegiance === 'Night’s Watch') {
+              return "#363636";
+            }
+            if (i.allegiance === 'House Royce, Night’s Watch') {
+              return "#D28C47";
+            }
+            if (i.allegiance === 'None') {
+              return "#99BAC7";
+            }
+            if (i.allegiance === 'House Arryn') {
+              return "#3183B4";
+            }
+            if (i.allegiance === 'Free Folk') {
+              return "#AEE6E6";
+            }
+            if (i.allegiance === 'House Clegane') {
+              return "#363636";
+            }
+            if (i.allegiance === 'Smallfolk') {
+              return "#999999";
+            }
+            if (i.allegiance === 'House Egen, House Arryn') {
+              return "FFFFFF";
+            }
+            if (i.allegiance === 'House Egen') {
+              return "FFFFFF";
+            }
+            if (i.allegiance === 'House Targaryen') {
+              return "#9A0400";
+            }
+            if (i.allegiance === 'House Baratheon of King’s Landing') {
+              return "#FFD200";
+            }
+      })
+      .attr("class","icon") /// GIVING A CLASS FOR WHEN YOU HOVER OVER THE ICONS
+      .attr("stroke", "#5D6467") /// GIVING THE ICONS A BORDER & BORDER-WITDH
+      .style("stroke-width", 1);
+
+```
+
+</details>
