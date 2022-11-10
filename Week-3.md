@@ -412,7 +412,7 @@ I ended up asking for help and got an example code on how i could make rows and 
 
 <img width="600" alt="Screenshot 2022-11-09 at 11 52 28 AM" src="https://user-images.githubusercontent.com/89772847/201102280-87f4f5b1-9f88-4b1a-8787-c4733a421b49.png">
 
-<details><summary>Open to see code</summary>
+<details><summary>Open to see the code for generating the icons inside the svg</summary>
 
 ```
 
