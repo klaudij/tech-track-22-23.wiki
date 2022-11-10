@@ -509,3 +509,11 @@ The colored icons are the ones based on the dataset. The black ones are generate
 
 
 ## Thursday
+For today i tried adding a tooltip for the icons.
+
+
+I also added a sword svg with an animation.
+All credits to ---> https://codepen.io/hexagoncircle/pen/ExjwZZg?editors=1100 
+
+
+
