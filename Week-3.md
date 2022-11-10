@@ -514,8 +514,8 @@ For today i tried adding a tooltip for the icons.
 
 I also added a sword svg with a fun animation.
 
-![Screenshot 2022-11-10 at 4 42 07 PM](https://user-images.githubusercontent.com/89772847/201139861-bf9e775c-91cd-4405-a1ce-c90a2ed906a5.png)
-![Screenshot 2022-11-10 at 4 42 12 PM](https://user-images.githubusercontent.com/89772847/201139926-0d120241-9890-44bc-b5be-c36a2224f199.png)
+<img width="271" alt="Screenshot 2022-11-10 at 8 49 51 PM" src="https://user-images.githubusercontent.com/89772847/201192321-d0dacb7b-a39b-4a48-a536-0e3ea2df1df8.png"><img width="271" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201192315-6e6b373c-2e23-4357-aea3-77069724733e.png">
+
 
 
 All credits to ---> https://codepen.io/hexagoncircle/pen/ExjwZZg?editors=1100 
