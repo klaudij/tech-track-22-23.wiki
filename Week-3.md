@@ -405,7 +405,7 @@ source of code:
 - https://d3-graph-gallery.com/graph/circularpacking_basic.html
 
 
-## Wednesday & Thursday
+## Wednesday
 On Wednesday i have been trying to generate icons in a svg instead of div circles with d3. This worked but the only problem was that the icons only generated in one straight line. This ain't going to work when you end up with almost 7000 icons. 
 I ended up asking for help and got an example code on how i could make rows and columns in which the icons could generate. [link to codepen](https://codepen.io/vijnv/pen/VwzqKpG)
 
@@ -503,3 +503,6 @@ I ended up asking for help and got an example code on how i could make rows and 
 ```
 
 </details>
+
+
+## Thursday
