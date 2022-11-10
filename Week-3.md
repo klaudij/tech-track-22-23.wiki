@@ -509,7 +509,32 @@ The colored icons are the ones based on the dataset. The black ones are generate
 
 
 ## Thursday
-For today i tried adding a tooltip for the icons.
+For today i tried adding a tooltip for the icons. With some help from the teacher and [this codepen](https://codepen.io/klaudij/pen/xxzqXVK) and trying out different variants from the code, i finally ended up with a tooltip that works!!! The only thing that needs to change is the styling, but that is for another day •̀.̫•́✧
+
+<img width="1212" alt="Screenshot 2022-11-10 at 9 19 03 PM" src="https://user-images.githubusercontent.com/89772847/201197656-da28a74a-79eb-40b5-807e-394fff89dcee.png">
+
+
+
+<details><summary>Open to see tooltip code</summary>
+
+```
+      .on("mouseover", (e, i) => d3
+        .select("#tooltip")
+        .transition()
+        .duration(175)
+        .style("opacity", 1)
+        .text(`Death #${i.order} ` + `${i.character_killed} ` + `Allegiance: ${i.allegiance} ` + `Where: ${i.location} ` + `When: season ${i.season}, episode ${i.episode} ` + `Killer: ${i.killer} ` + `Method: ${i.method} `)
+      )
+      .on("mousemove", (e) => d3
+        .select("#tooltip")
+        .style("left", (e.pageX - 200) + "px")
+        .style("top", (e.pageY - 60) + "px")
+      )
+      .on("mouseout", (e) => d3.select("#tooltip").style("opacity", 0));
+
+```
+
+</details>
 
 
 I also added a sword svg with a fun animation.
