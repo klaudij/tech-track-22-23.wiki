@@ -557,6 +557,7 @@ All credits to ---> https://codepen.io/hexagoncircle/pen/ExjwZZg?editors=1100
 
 
 ## Friday
+Today i was busy with upgrading my css animation for the title and changing color of the background with javascript
 
 <img width="260" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201360987-40c4a66e-722f-46a3-8776-7a56e57d4579.png"><img width="271" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201361031-3e633f97-62e1-460d-8173-1ffd7fbc5ab5.png">
 
