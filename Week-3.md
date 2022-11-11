@@ -557,10 +557,9 @@ All credits to ---> https://codepen.io/hexagoncircle/pen/ExjwZZg?editors=1100
 
 
 ## Friday
-Today i was busy with upgrading my css animation for the title and changing color of the background with javascript
+Today i was busy with upgrading my css animation for the title and changing color and background IMG of with javascript
 
-<img width="260" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201360987-40c4a66e-722f-46a3-8776-7a56e57d4579.png"><img width="271" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201361031-3e633f97-62e1-460d-8173-1ffd7fbc5ab5.png">
-
+<img width="260" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201368907-d2887641-cb77-4dc2-b87b-cdaa447676ae.png"><img width="260" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201368927-ff87bf80-473b-4a9d-ba6c-ddc68d96d7c6.png"><img width="285" alt="Screenshot 2022-11-10 at 8 49 45 PM" src="https://user-images.githubusercontent.com/89772847/201368943-6e9d4cbb-2fbc-4433-a7c2-ff76898b7be7.png">
 
 
 
@@ -585,6 +584,26 @@ function changeBgColor()	{
 }
 
 setInterval(changeBgColor, 4200)
+
+
+function changeBg()	{
+  const div = document.querySelector(".logo-background");
+  const images = ["url('../images/arryn-logo.png')", 
+  "url('../images/baratheon-logo.png')", 
+  "url('../images/greyjoy-logo.png')", 
+  "url('../images/lannister-logo.png')", 
+  "url('../images/martell-logo.png')", 
+  "url('../images/stark-logo.png')",
+  "url('../images/targaryen-logo.png')",
+  "url('../images/tully-logo.png')",
+  "url('../images/tyrell-logo.png')"]; 
+
+  const bg = images[Math.floor(Math.random() * images.length)];
+
+  div.style.backgroundImage = bg;
+}
+
+setInterval(changeBg, 4200)
 
 ```
 
