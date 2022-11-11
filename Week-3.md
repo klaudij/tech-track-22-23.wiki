@@ -615,3 +615,4 @@ Sources that helped me:
 - https://codepen.io/daveredfern/pen/zBGBJV
 
 
+Besides this, i also changed some class names, to make them make more sense and change the styling for my tooltip:
