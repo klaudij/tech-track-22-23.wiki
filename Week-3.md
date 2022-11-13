@@ -615,4 +615,8 @@ Sources that helped me:
 - https://codepen.io/daveredfern/pen/zBGBJV
 
 
-Besides this, i also changed some class names, to make them make more sense and change the styling for my tooltip:
+Besides this, i also changed some class names, to make them make more sense and added all the colors for each allegiance + added the array that contains all deaths from season 1 to 8.
+
+![Screenshot 2022-11-13 at 1 40 41 PM](https://user-images.githubusercontent.com/89772847/201522161-0283920f-189d-4632-9b6c-0317ede96d4e.png)
+
+
