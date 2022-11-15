@@ -18,5 +18,123 @@ During class i also managed to fix the tooltip. Before i used the .text() functi
 
 
 ## Tuesday
+Today i added an extra graph to show who the deadliest killer(s) are. 
+I also wanted to make the circles draggable but for some reason the function doesn't work like in the example.. ;(
 
+![Screenshot 2022-11-15 at 2 09 45 PM](https://user-images.githubusercontent.com/89772847/201927899-84a42fd6-ed57-4f12-a8c5-e77220cf32ef.png)
+![Screenshot 2022-11-15 at 2 09 52 PM](https://user-images.githubusercontent.com/89772847/201927916-70ed5994-f451-45a1-bc83-d184e54684ff.png)
+
+<details><summary>Open to see code</summary>
+
+```
+// DATA
+///Who has the most kills - by using D3
+// Creating new data array with map function
+const allKillers = d3.rollups(allDeathsArray, v => v.length, d => d.killer).map(i => {
+  return {
+    name: i[0],
+    totalKills: i[1]
+  }
+})
+// console.log(allKillers)
+
+
+// set the dimensions and margins of the graph
+var width = 550
+var height = 550
+
+// append the svg object to the body of the page
+var svg = d3.select("#my_dataviz")
+  .append("svg")
+    .attr("width", 550)
+    .attr("height", 550)
+
+
+  // Size scale for countries
+  var size = d3.scaleLinear()
+    .domain([0, 1426])
+    .range([7,60])  // circle will be between 7 and 55 px wide
+
+
+    var color = d3.scaleOrdinal()
+    .domain([0, 1426])
+    .range(d3.schemeSet2);
+
+
+  // Initialize the circle: all located at the center of the svg area
+  var node = svg.append("g")
+    .selectAll("circle")
+    .data(allKillers)
+    .enter()
+    .append("circle")
+      .attr("class", "node")
+      .attr("r", function(d){ return size(d.totalKills)})
+      .attr("cx", width / 2)
+      .attr("cy", height / 2)
+      .style("fill", function(d){ return color(d.totalKills)})
+      .style("fill-opacity", 0.8)
+      .attr("stroke", "black")
+      .style("stroke-width", 1)
+      .on("mouseover", (e, i) =>  
+      d3.select("#tooltip1")
+      .html("<p><u>" + i.name +"</u></p>" + "<p>" + i.totalKills + " kills</p>")
+      .transition()
+      .duration(175)
+      .style("opacity", 1)
+    )
+    .on("mousemove", (e) => 
+       d3.select("#tooltip1")
+      .style("left", (e.pageX - 70) + "px")
+      .style("top", (e.pageY - 80) + "px")
+    )
+    .on("mouseout", (e) =>  d3.select("#tooltip1").style("opacity", 0));
+    // .call(d3.drag() // call specific function when circle is dragged
+    // .on("start", dragstarted)
+    // .on("drag", dragged)
+    // .on("end", dragended));
+
+
+
+
+  // Features of the forces applied to the nodes:
+  var simulation = d3.forceSimulation()
+      .force("center", d3.forceCenter().x(width / 2).y(height / 2)) // Attraction to the center of the svg area
+      .force("charge", d3.forceManyBody().strength(1)) // Nodes are attracted one each other of value is > 0
+      .force("collide", d3.forceCollide().strength(.1).radius(function(d){ return (size(d.totalKills)+6) }).iterations(5)) // Force that avoids circle overlapping
+
+  // Apply these forces to the nodes and update their positions.
+  // Once the force algorithm is happy with positions ('alpha' value is low enough), simulations will stop.
+  simulation
+      .nodes(allKillers)
+      .on("tick", function(d){
+        node
+            .attr("cx", function(d){ return d.x; })
+            .attr("cy", function(d){ return d.y; })
+      });
+
+
+//  // What happens when a circle is dragged?
+//  function dragstarted(d) {
+//   if (!d3.event.active) simulation.alphaTarget(.03).restart();
+//   d.fx = d.x;
+//   d.fy = d.y;
+// }
+// function dragged(d) {
+//   d.fx = d3.event.x;
+//   d.fy = d3.event.y;
+// }
+// function dragended(d) {
+//   if (!d3.event.active) simulation.alphaTarget(.03);
+//   d.fx = null;
+//   d.fy = null;
+// }
+
+```
+
+</details>
+
+
+
+
+source that helped me build it: https://d3-graph-gallery.com/graph/circularpacking_template.html
  
