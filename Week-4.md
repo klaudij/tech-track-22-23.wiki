@@ -22,8 +22,7 @@ Today i added an extra graph to show who the deadliest killer(s) are.
 I also wanted to make the circles draggable but for some reason the function doesn't work like in the example.. ;(
 
 
-![Screenshot 2022-11-15 at 2 09 45 PM](https://user-images.githubusercontent.com/89772847/201927899-84a42fd6-ed57-4f12-a8c5-e77220cf32ef.png)
-![Screenshot 2022-11-15 at 2 09 52 PM](https://user-images.githubusercontent.com/89772847/201927916-70ed5994-f451-45a1-bc83-d184e54684ff.png)
+![Screenshot 2022-11-15 at 2 09 45 PM](https://user-images.githubusercontent.com/89772847/201927899-84a42fd6-ed57-4f12-a8c5-e77220cf32ef.png)![Screenshot 2022-11-15 at 2 09 52 PM](https://user-images.githubusercontent.com/89772847/201927916-70ed5994-f451-45a1-bc83-d184e54684ff.png)
 
 <details><summary>Open to see code</summary>
 
@@ -134,8 +133,8 @@ var svg = d3.select("#my_dataviz")
 
 </details>
 
-
-
-
 source that helped me build it: https://d3-graph-gallery.com/graph/circularpacking_template.html
+
+
+Besides the graph i also worked on the hierarchy of my HTML & SCSS and started looking into how 
  
