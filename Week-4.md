@@ -19,3 +19,4 @@ During class i also managed to fix the tooltip. Before i used the .text() functi
 
 ## Tuesday
 
+ 
