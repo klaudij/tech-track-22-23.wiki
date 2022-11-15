@@ -18,7 +18,16 @@ During class i also managed to fix the tooltip. Before i used the .text() functi
 
 
 ## Tuesday
-Today i added an extra graph to show who the deadliest killer(s) are. 
+I started the day with watching the [Oh Snap! presentation](https://www.youtube.com/watch?v=34zcWFLCDIc&t=2678s&ab_channel=WebConferencesAmsterdam). Which was pretty interesting to watch. There are some features i would like to add to my own project, for example the Overscroll effect. My idea is to show the icons one by one on screen while you scroll and when the last death appears on screen thats when the Overscroll effect comes in play.
+
+<img width="602" alt="Screenshot 2022-11-15 at 2 54 14 PM" src="https://user-images.githubusercontent.com/89772847/201936820-92398d63-0b98-4c44-99e3-869c1c0098a8.png">
+<br>
+<br>
+
+
+
+
+After watching the presentation i added an extra graph to show who the deadliest killer(s) are. 
 I also wanted to make the circles draggable but for some reason the function doesn't work like in the example.. ;(
 
 
