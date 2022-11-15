@@ -148,4 +148,6 @@ source that helped me build it: https://d3-graph-gallery.com/graph/circularpacki
 
 Besides the graph i also worked on the hierarchy of my HTML & SCSS and started looking into how i could make the icons appear on screen when scrolling one by one + a counter on top which shows the death count.
 
+- https://codepen.io/GreenSock/pen/gOabMXv
+
  
