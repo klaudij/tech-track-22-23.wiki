@@ -137,5 +137,6 @@ var svg = d3.select("#my_dataviz")
 source that helped me build it: https://d3-graph-gallery.com/graph/circularpacking_template.html
 
 
-Besides the graph i also worked on the hierarchy of my HTML & SCSS and started looking into how 
+Besides the graph i also worked on the hierarchy of my HTML & SCSS and started looking into how i could make the icons appear on screen when scrolling one by one + a counter on top which shows the death count.
+
  
