@@ -24,3 +24,9 @@
 4. Visueel ontwerp - Finishing the visual concept
 5. Development
 
+
+
+## Sketchnote 3
+(**Wednesday Week 3 - Laura Verkade from NOS**)
+
+
