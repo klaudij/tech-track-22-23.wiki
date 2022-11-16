@@ -154,8 +154,7 @@ Besides the graph i also worked on the hierarchy of my HTML & SCSS and started l
 
 
 ## Wednesday
-
-During class we had a
+Today we had a guest  lecture from Laura Verkade from NPOon3
 <img width="753" alt="Screenshot 2022-11-16 at 5 27 34 PM" src="https://user-images.githubusercontent.com/89772847/202237320-8596ecfc-1785-4589-863d-e02714bd4222.png">
 
  
