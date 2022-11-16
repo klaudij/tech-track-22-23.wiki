@@ -59,6 +59,12 @@ desktop/mobiel 40%/60%
 - Hoeft niet altijd cijfers, kan ook met behulp van visueel beeld en interactie 
 - 
 
+**Wat heb ik nodig **
+- hoeveel tijd heb ik? -
+- welke data mis ik? - welke gegevens mis ik nog?
+- welke techniek wil ik gebruiken ? - welke technieken heb ik nodig?
+
+- library : lottieFiles 
 
 
 
