@@ -26,7 +26,40 @@
 
 
 
+***
+
+
 ## Sketchnote 3
-(**Wednesday Week 3 - Laura Verkade from NOS**)
+(**Wednesday Week 3 - Laura Verkade from NOSop3**)
+
+- Interactive: manier om het nieuws wat duidelijker te laten zien doormiddel van interactie vormen
+**Cijfers:**
+- gen z 8 seconden heb je nodig om iemands aandacht te pakken
+- millenials 12 sec
+- gemiddelde leestijd 3-3.5 min
+desktop/mobiel 40%/60%
+
+**Doelgroep: **
+- Wat speelt er af in de doelgroep
+- Is er al kennis? moet je vanaf het begin starten of verder?
+
+**Wat wil je eigenlijk vertellen?**
+- Wat is je centrale vraag?
+- Wat wil je dat de kijker weet wanneer die klaar is.
+- hoe specifieker hoe makkelijker het je voor jezelf maakt.
+- geen lange vragen
+- Begin, klein, kader het af en less is more
+
+**Welk soort verhaal wil je vertellen**
+- Welke interacties zijn er mogelijk om het verhaal te verduidelijken en te ondersteunen
+- hoe complexer hoe meer tijd het kost.
+
+**Hoe wil je het visualiseren ?**
+- bar chart, cirkel diagram etc. <---- dit hoeft niet altijd op een standaard manier
+- Hoeft niet altijd cijfers, kan ook met behulp van visueel beeld en interactie 
+- 
+
+
+
 
 
