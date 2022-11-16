@@ -150,4 +150,12 @@ Besides the graph i also worked on the hierarchy of my HTML & SCSS and started l
 
 - https://codepen.io/GreenSock/pen/gOabMXv
 
+
+
+
+## Wednesday
+
+During class we had a
+<img width="753" alt="Screenshot 2022-11-16 at 5 27 34 PM" src="https://user-images.githubusercontent.com/89772847/202237320-8596ecfc-1785-4589-863d-e02714bd4222.png">
+
  
