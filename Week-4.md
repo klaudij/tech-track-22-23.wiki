@@ -190,17 +190,34 @@ After that i started
 ```
 <br> 
 
-I also experimenten with the scrollTrigger and watched the explanation video on greensock --->https://greensock.com/scrolltrigger/.
+I also experimenten with the scrollTrigger and watched the explanation video on greensock ---> https://greensock.com/scrolltrigger/
 While watching, i tried to add the examples that are being shown in the video to my project and see if i could play around with it and make it work for me.
 
-What i wanted to do is to make the death-counter and the icons pop on screen when the titel is out of the screen. 
+What i tried and wanted to do is to make the death-counter and the icons pop on screen when the titel is out of the screen. 
 
 <img width="753" alt="Screenshot 2022-11-16 at 5 27 34 PM" src="https://user-images.githubusercontent.com/89772847/202458830-fb495a2d-2031-4f0e-8024-e0cea8c7b2ed.png">
+
+(For downloading GreenSock to my project i used the CDN version, for some reason the NPM install doesnt work ;(. )
 
 <details><summary>Open to see gsap. code</summary>
 
 ```
-
+  gsap.from('.oneDeathHover', {
+        scrollTrigger : { // ScrollTrigger function
+          trigger: ".allDeaths", /// Here i want the scroll to be triggered on the SVG
+          start:"100px 40%", // Positioning for when the scoll trigger should start
+          end: "bottom 300px",// Positioning for when the scoll trigger should end
+          // pin: ".death-counter",  /// Tried pinning down the death-counter, but it doesn't work ;( 
+          markers: true, /// only during development!
+          scrub: .4, /// Locks the animation to scroll. 
+          toggleActions:"restart pause pause pause" /// 1. When entering the screen 2. Forward passed the end point 3. For when scrolling back after 2 4. when scrolling all the way back pass the start.
+      
+        }, /// Animation that plays for each icon when it appears on screen
+        y: -50,
+        display: 'none',
+        stagger: 0.25,
+        duration: .25
+  });
 
 ```
 
