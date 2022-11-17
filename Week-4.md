@@ -156,12 +156,28 @@ Besides the graph i also worked on the hierarchy of my HTML & SCSS and started l
 ## Wednesday
 Today we had a guest  lecture from Laura Verkade from NPOop3. 
 
-I also fixed the drag function for the extra graph. The problem was that i used the source code from en earlier version on D3... (T_T). The only thing i want to work on it for now is that the cicrles dont get dragged beyond the frame and color coding based on allegiance.
+I also fixed the drag function for the extra graph. The problem was that i used the source code from an older version of D3... (T_T). The only thing i want to work on it for now is that the cicrles dont get dragged beyond the frame and color coding based on allegiance.
 <img width="753" alt="Screenshot 2022-11-16 at 5 27 34 PM" src="https://user-images.githubusercontent.com/89772847/202237320-8596ecfc-1785-4589-863d-e02714bd4222.png">
 
 
 
 As for my icons, Robert helped me with an animation example (https://codepen.io/klaudij/pen/XWYemjG), so for now i need to make it work on my project which im going to do tomorrow ( ͡° ͜ʖ ͡°)
 
+
+
+## Thursday
+
+Today i worked on one of the issues for the extra graph, where the circles are permitted for going beyond the frame. I found an example that worked for my code ---> https://observablehq.com/@d3/hello-d3-drag?collection=@d3/d3-drag
+
+```
+  function dragged(event, d) {
+    // d.fx = event.x;
+    // d.fy = event.y;
+
+    // THE CODE I ADDED
+    d.fx = Math.max(0, Math.min(width, event.x));
+    d.fy = Math.max(0, Math.min(height, event.y));
+  }
+```
 
  
