@@ -167,7 +167,7 @@ As for my icons, Robert helped me with an animation example (https://codepen.io/
 
 ## Thursday
 
-Today i worked on one of the issues for the extra graph, where the circles are permitted for going beyond the frame. I found an example that worked for my code ---> https://observablehq.com/@d3/hello-d3-drag?collection=@d3/d3-drag
+Today i worked on one of the issues for the extra graph, where the circles are permitted for going beyond the frame. I found an example that worked for me ---> https://observablehq.com/@d3/hello-d3-drag?collection=@d3/d3-drag
 
 ```
   function dragged(event, d) {
@@ -179,5 +179,33 @@ Today i worked on one of the issues for the extra graph, where the circles are p
     d.fy = Math.max(0, Math.min(height, event.y));
   }
 ```
+
+
+After that i started 
+
+
+```
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/ScrollTrigger.min.js"></script>
+```
+<br> 
+
+I also experimenten with the scrollTrigger and watched the explanation video on greensock --->https://greensock.com/scrolltrigger/.
+While watching, i tried to add the examples that are being shown in the video to my project and see if i could play around with it and make it work for me.
+
+What i wanted to do is to make the death-counter and the icons pop on screen when the titel is out of the screen. 
+
+<img width="753" alt="Screenshot 2022-11-16 at 5 27 34 PM" src="https://user-images.githubusercontent.com/89772847/202458830-fb495a2d-2031-4f0e-8024-e0cea8c7b2ed.png">
+
+<details><summary>Open to see gsap. code</summary>
+
+```
+
+
+```
+
+</details>
+
+
 
  
