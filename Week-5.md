@@ -32,5 +32,8 @@ function changeNumber() {
 
 ## Tuesday
 
+https://codepen.io/MathijsLemmers/pen/rNLyJQb
+
+
 I tried adding the AOS library to my project but for some reason it doesn't work. So i'll be looking into this on another day.
 source library: https://michalsnik.github.io/aos/
