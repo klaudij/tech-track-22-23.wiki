@@ -31,11 +31,18 @@ function changeNumber() {
 </details>
 
 ## Tuesday
+Today i've been working on refining the death-counter and a smooth fade-up for the second graph. When you scroll, the second graph should fade-up on the screen just when the death-counter & icons are out of viewport.
 
-https://codepen.io/MathijsLemmers/pen/rNLyJQb
+sources that helped me today:
+- https://codepen.io/MathijsLemmers/pen/rNLyJQb
+- https://greensock.com/docs/v3/Plugins/ScrollTrigger/static.batch()
+- https://greensock.com/cheatsheet/
+- https://greensock.com/forums/topic/25337-toggleclass-on-elements-entering-viewport-with-scrolltrigger/
+- https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter
+- https://ihatetomatoes.net/scrolltrigger-tutorial-toggleactions-toggleclass/#how-to-use-scrolltrigger-toggle-actions
 
-https://greensock.com/docs/v3/Plugins/ScrollTrigger/static.batch()
 
+<br>
+I also tried adding the AOS library to my project but for some reason it doesn't work. So i'll be looking into this on another day.
 
-I tried adding the AOS library to my project but for some reason it doesn't work. So i'll be looking into this on another day.
 source library: https://michalsnik.github.io/aos/
