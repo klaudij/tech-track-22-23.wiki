@@ -50,3 +50,6 @@ source library: https://michalsnik.github.io/aos/
 
 
 ## Wednesday
+
+
+https://animate.style/#documentation
