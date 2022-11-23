@@ -50,6 +50,18 @@ source library: https://michalsnik.github.io/aos/
 
 
 ## Wednesday
+Today i continued working on my death-counter and the icons. It stopped working and i had no idea why.. But i managed to repair/fix it by changing the start position from `start: "0px 68px", ` to `start: function() {return document.querySelector('.allDeaths').offsetwidth;},`
+And tweaking the start position for the icons.
+
+After this i worked on the css animation i made for the titel etc. The animation were glitching and not working properly so i have been trying to tweak the code a bit, but it was not working how i wanted it to.. So googling for an alternative library and i have found one! [Animate.css](https://animate.style/#documentation). i tried it first out by using CDN. After everything worked how i wanted i installed it with NPM
+
+`$ npm install animate.css --save`
 
 
-https://animate.style/#documentation
+Sources i used today:
+- https://greensock.com/forums/topic/34061-stumped-pin-section-throws-off-scrolltrigger-start-positions-for-other-elements/
+- https://greensock.com/forums/topic/31823-start-positions-for-animations-are-off-due-to-pinned-element/
+- https://greensock.com/cheatsheet/
+- https://animate.style/#documentation
+
+
