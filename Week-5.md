@@ -79,3 +79,10 @@ How it looks now:
 The sword has a floating animation. Everytime the sword hits the 'ground', the background color and logo change. For now it looks okay, but i may change it later..
 
 Source for the floating animation: https://codepen.io/itslit/pen/brzGYo
+
+I also started looking into LottieFiles and started playing with some of their animations
+
+<img width="381" alt="Screenshot 2022-11-24 at 1 52 09 PM" src="https://user-images.githubusercontent.com/89772847/203789069-041a4ed1-ddbb-4c20-ac7b-c3b0f709272b.png">
+
+
+source: https://lottiefiles.com/19799-sword
