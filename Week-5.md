@@ -67,4 +67,15 @@ Sources i used today:
 ## Thursday
 Today i didn't do anything major. just changing the animation on some places. For example the title.
 
-For now it looks okay, but i may change it later.
+How it looked before:
+
+<img width="374" alt="Screenshot 2022-11-24 at 1 29 13 PM" src="https://user-images.githubusercontent.com/89772847/203785065-e574ac2d-02b6-4002-be1d-238d6485dc52.png">
+
+How it looks now:
+
+<img width="396" alt="Screenshot 2022-11-24 at 1 29 40 PM" src="https://user-images.githubusercontent.com/89772847/203785129-fc6447c7-6601-4263-bec6-0d3432d9a4d6.png">
+
+
+The sword has a floating animation. Everytime the sword hits the 'ground', the background color and logo change. For now it looks okay, but i may change it later..
+
+Source for the floating animation: https://codepen.io/itslit/pen/brzGYo
