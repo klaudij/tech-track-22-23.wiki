@@ -64,4 +64,7 @@ Sources i used today:
 - https://greensock.com/cheatsheet/
 - https://animate.style/#documentation
 
+## Thursday
+Today i didn't do anything major. just changing the animation on some places. For example the title.
 
+For now it looks okay, but i may change it later.
