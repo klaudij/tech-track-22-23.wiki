@@ -89,7 +89,7 @@ source: https://lottiefiles.com/19799-sword
 
 ## Friday
 
-During class we had a workshop on how to deploy our site, using [Netlify](https://www.netlify.com/, [Vercel](https://vercel.com/) and github actions.
+During class we had a workshop on how to deploy our site, using [Netlify](https://www.netlify.com/), [Vercel](https://vercel.com/) and github actions.
 
 I tried deploying my site using Vercel but got some errors :( 
 But with some help, we fixed it by
