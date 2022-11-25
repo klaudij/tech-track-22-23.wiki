@@ -103,4 +103,5 @@ export default defineConfig({
 })
 ```
 
-I had an `await` outside of an async, and that's what caused the error. So we put (almost) everything `async function()`
+I had an `await` outside of an async, and that's what caused the error. So we put everything `async function()` for it to work.
+
