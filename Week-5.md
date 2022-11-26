@@ -102,8 +102,9 @@ export default defineConfig({
   base: "./"
 })
 ```
+for the other error. I put an `await` outside of an async, and that's what caused the error. So we put everything `async function()` for it to work.
 
-I had an `await` outside of an async, and that's what caused the error. So we put everything `async function()` for it to work.
 
 
-https://vercel.com/klaudij/tech-track-22-23
+## Saturday
+I added an extra graph to show the total deaths for each season. This is a proof of concept and can be found with the following link: https://codepen.io/klaudij/pen/xxzzGmZ?editors=1111
