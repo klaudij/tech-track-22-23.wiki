@@ -107,4 +107,12 @@ for the other error. I put an `await` outside of an async, and that's what cause
 
 
 ## Saturday
-I added an extra graph to show the total deaths for each season. This is a proof of concept and can be found with the following link: https://codepen.io/klaudij/pen/xxzzGmZ?editors=1111
+I added extra graphs to show the total deaths for each season. 
+
+<img width="325" alt="Screenshot 2022-11-26 at 3 03 39 PM" src="https://user-images.githubusercontent.com/89772847/204092743-f71081d5-6b95-47d9-b83a-4828c44d29b2.png">
+
+<img width="361" alt="Screenshot 2022-11-26 at 3 04 15 PM" src="https://user-images.githubusercontent.com/89772847/204092747-3531c269-9866-4104-9b2b-7ca3f086160c.png">
+
+
+
+This is a proof of concept and can be found with the following link: https://codepen.io/klaudij/pen/xxzzGmZ?editors=1111
