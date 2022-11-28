@@ -5,3 +5,7 @@ Last week i noticed that the background images disappeared on the live version a
 I tried using css animation for changing the background images instead of using javascript and it worked on the live website. So i decided to use css animation for changing the bg-images and the bg-color.
 
 
+For the second graph i wanted the colors to match their allegiance. But in my data, the killers aren't assigned to an allegiance so i had to do this manually with a function 
+`.style("fill", killerFill)`. In this case `killerFill()` is the function where i assign the colors based on the allegiance.
+
+<img width="555" alt="Screenshot 2022-11-28 at 3 38 30 PM" src="https://user-images.githubusercontent.com/89772847/204304873-1e5b7f41-dc26-4c61-a66f-24638d2d3949.png">
