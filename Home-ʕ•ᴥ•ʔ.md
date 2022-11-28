@@ -1,1 +1,1 @@
-Welcome to the tech-track-22-23 wiki!
+In the [Read.me file you can read and find all the n....](https://github.com/klaudij/tech-track-22-23/blob/main/README.md)
