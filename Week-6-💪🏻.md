@@ -9,3 +9,7 @@ For the second graph i wanted the colors to match their allegiance. But in my da
 `.style("fill", killerFill)`. In this case `killerFill()` is the function where i assign the colors based on the allegiance.
 
 <img width="555" alt="Screenshot 2022-11-28 at 3 38 30 PM" src="https://user-images.githubusercontent.com/89772847/204304873-1e5b7f41-dc26-4c61-a66f-24638d2d3949.png">
+
+
+## Tuesday
+Today i worked on my read.me An instructions to download, run and deploy my application.
