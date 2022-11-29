@@ -1,4 +1,17 @@
-Welcome to the tech-track-22-23 wiki!
+## Contents 🔖
+
+## Introduction 👋🏻
 
 
-[see](https://github.com/klaudij/tech-track-22-23/wiki)
+
+
+
+
+
+
+## Resources 📜
+The following are all the recourses that have been used:
+
+
+
+In the [Read.me](https://github.com/klaudij/tech-track-22-23/blob/main/README.md) file you can find the installation and deploy instructions
