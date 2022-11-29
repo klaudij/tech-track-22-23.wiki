@@ -12,4 +12,4 @@ For the second graph i wanted the colors to match their allegiance. But in my da
 
 
 ## Tuesday
-Today i worked on my read.me An instructions to download, run and deploy my application.
+Today i worked on my read.me (An instructions to download, run and deploy my application.)
