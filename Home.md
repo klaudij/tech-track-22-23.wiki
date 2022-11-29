@@ -7,7 +7,9 @@
 ## Introduction 👋🏻
 
 
+Here you can find my weekly log of activities,
 
+in which you find my process from finding data to the building process to the final results. Other than that you can also find the different exercises....
 
 
 
