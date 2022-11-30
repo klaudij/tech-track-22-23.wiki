@@ -2,7 +2,14 @@
 In todays class we did a quick recap on CSS keyframes & transitions. We also got introduced to GreenSock and we got the time to pay with it with our SVG from week 1 ---->
 https://codepen.io/klaudij/pen/ZERYbZy
 
+<img width="324" alt="Screenshot 2022-11-30 at 10 44 48 AM" src="https://user-images.githubusercontent.com/89772847/204762485-53aec720-fb0a-4852-98ca-b642ee584124.png">
+
+<br>
+
 During class i also managed to fix the tooltip. Before i used the .text() function, but the problem was that it puts everything into a single line of text. Which is what i don't want. After some googling, i came across an example with a .html() function. (I sadly forgot to save the link ;( ) But thanks to this example i managed to figure out a solution which works for me !!
+
+<img width="239" alt="Screenshot 2022-11-30 at 10 45 58 AM" src="https://user-images.githubusercontent.com/89772847/204762766-a05314b7-8db4-4480-945e-f16a19064e6a.png">
+
 
 <details><summary>Open to see solution</summary>
 
