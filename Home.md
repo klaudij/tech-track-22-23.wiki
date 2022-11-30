@@ -22,9 +22,18 @@ The following are all the recourses that have been used during my process:
 
 **Building**
 - https://d3-graph-gallery.com/graph/circularpacking_basic.html
+- https://d3-graph-gallery.com/graph/circularpacking_template.html
+- https://codepen.io/klaudij/pen/XWYemjG
+- https://observablehq.com/@d3/hello-d3-drag?collection=@d3/d3-drag
+- https://greensock.com/scrolltrigger/
+- https://codepen.io/mikeK/pen/rNxRNJd
+- https://greensock.com/forums/topic/25337-toggleclass-on-elements-entering-viewport-with-scrolltrigger/
+- https://ihatetomatoes.net/scrolltrigger-tutorial-toggleactions-toggleclass/#how-to-use-scrolltrigger-toggle-actions
+- https://vercel.com/dashboard
 - https://codepen.io/Funsella/pen/nEreQq
 - https://www.youtube.com/watch?v=NTqmimXu1XM&ab_channel=OnlineTutorials
 - https://github.com/Rhut-virani/Game_Of_Thrones
+
 
 
 **Libraries/frameworks**
