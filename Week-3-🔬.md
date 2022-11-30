@@ -1,5 +1,8 @@
   ## Monday
 In today's class we started the introduction with D3. With the information from the slides and some example codes from the teacher i made a little graph from my Game Of Thrones data. In the graph you can see the total deaths from different allegiance in season 1. ---> https://codepen.io/klaudij/pen/MWXbWNX?editors=1111
+<img width="362" alt="Screenshot 2022-11-30 at 10 39 28 AM" src="https://user-images.githubusercontent.com/89772847/204761110-fbc8f8f5-bdb0-49f1-acf3-414ca7abcb18.png">
+
+
   
 
   ## Tuesday
