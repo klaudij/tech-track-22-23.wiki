@@ -5,7 +5,8 @@
 - Resources 📜
 
 ## Introduction 👋🏻
-![giphy](https://user-images.githubusercontent.com/89772847/204755695-c12a6d6c-495a-4cea-a22a-1444880f1589.gif)
+![got-welcome](https://user-images.githubusercontent.com/89772847/204822971-c38b04cf-ed5a-463c-a300-684d47117134.gif)
+
 
 Here you will find my process based on weekly log of activities, in which you find my process from finding data to the building process to the final results. Other than that you can also find sketch-notes, exercises from during the class and a reflection.
 
@@ -42,5 +43,8 @@ The following are all the recourses that have been used during my process:
 - https://greensock.com/
 - https://animate.style/
 - https://lottiefiles.com/
+
+![4](https://user-images.githubusercontent.com/89772847/204823053-80bcc666-53fe-4b42-9634-ccb469e284a4.gif)
+
 
 (In the [Read.me](https://github.com/klaudij/tech-track-22-23/blob/main/README.md) file you can find the installation and deploy instructions)
