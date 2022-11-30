@@ -41,5 +41,6 @@ The following are all the recourses that have been used during my process:
 - https://d3js.org/
 - https://greensock.com/
 - https://animate.style/
+- https://lottiefiles.com/
 
 (In the [Read.me](https://github.com/klaudij/tech-track-22-23/blob/main/README.md) file you can find the installation and deploy instructions)
