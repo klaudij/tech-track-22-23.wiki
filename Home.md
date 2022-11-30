@@ -8,7 +8,7 @@
 ![got-welcome](https://user-images.githubusercontent.com/89772847/204822971-c38b04cf-ed5a-463c-a300-684d47117134.gif)
 
 
-Here you will find my process based on weekly log of activities, in which you find my process from finding data to the building process to the final results. Other than that you can also find sketch-notes, exercises from during the class and a reflection.
+Here you will find my process based on weekly log of activities, in which you find my process from finding data to the building process to the final results. Other than that you can also find sketch-notes, exercises from during the classes and a reflection.
 
 
 ## Resources 📜
