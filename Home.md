@@ -5,14 +5,9 @@
 - Resources 📜
 
 ## Introduction 👋🏻
+![giphy](https://user-images.githubusercontent.com/89772847/204755695-c12a6d6c-495a-4cea-a22a-1444880f1589.gif)
 
-
-Here you can find my weekly log of activities,
-
-in which you find my process from finding data to the building process to the final results. Other than that you can also find the different exercises....
-
-
-
+Here you will find my process based on weekly log of activities, in which you find my process from finding data to the building process to the final results. Other than that you can also find sketch-notes, and exercises from during the class.
 
 
 ## Resources 📜
