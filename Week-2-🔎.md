@@ -39,7 +39,7 @@ On ThePudding website i found intresting visualisation how they potrait a 'short
 
 
 # - Final choice
-The subject I'm choosing for my final assignment is subject 1: Game of Thrones - deaths through all 8 seasons, because I've been watching House Of the Dragon (which was recently released) and i've been a game of thrones fan, so i thought why not. Plus i already have c ool idea for the visualization.
+The subject I'm choosing for my final assignment is subject 1: Game of Thrones - deaths through all 8 seasons, because I've been watching House Of the Dragon (which was recently released) and i've been a game of thrones fan, so i thought why not. Plus i already have cool idea for the visualization.
 <br>
 
 
