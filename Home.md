@@ -14,7 +14,7 @@ Here you will find my process based on weekly log of activities, in which you fi
 The following are all the recourses that have been used during my process:
 
 **Data**
-- https://raw.githubusercontent.com/washingtonpost/data-game-of-thrones-deaths/master/game-of-thrones-deaths-data.csv from
+- https://raw.githubusercontent.com/washingtonpost/data-game-of-thrones-deaths/master/game-of-thrones-deaths-data.csv
 - https://github.com/washingtonpost/data-game-of-thrones-deaths/blob/master/README.md
 - https://graphics.reuters.com/HEALTH-CORONAVIRUS/DEATHS/xlbpgobgapq/index.html
 - https://github.com/benborgers/opensheet#readme
