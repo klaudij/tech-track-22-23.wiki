@@ -23,5 +23,15 @@ sword svg:
 
 <img width="91" alt="Screenshot 2022-11-30 at 11 30 05 AM" src="https://user-images.githubusercontent.com/89772847/204773083-a7cd92a0-3b52-4ca3-9141-3fb18526c338.png">
 
-Also added a scroll down hint, just in case the people don't know what to do.
+
+Also added a scroll down hint, just in case people don't know what to do.
+
+<img width="183" alt="Screenshot 2022-11-30 at 3 19 04 PM" src="https://user-images.githubusercontent.com/89772847/204819796-4a11d172-fda8-4c96-b73a-300d0219c78a.png">
+
+
+And i've changed the death-counter. Previously the numbers only showed up while scrolling, but i've found a small mistakes which was the reason for this. It was a really stupid one, i accidentally gave the death counter a class (which was also used by another div) and somehow this was the reason for a bug💀
+
+<img width="348" alt="Screenshot 2022-11-30 at 3 19 15 PM" src="https://user-images.githubusercontent.com/89772847/204819905-c3db09a7-a169-4b94-a16b-025afe052c24.png">
+
+
 
