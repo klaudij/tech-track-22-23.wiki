@@ -29,9 +29,12 @@ Also added a scroll down hint, just in case people don't know what to do.
 <img width="183" alt="Screenshot 2022-11-30 at 3 19 04 PM" src="https://user-images.githubusercontent.com/89772847/204819796-4a11d172-fda8-4c96-b73a-300d0219c78a.png">
 
 
-And i've changed the death-counter. Previously the numbers only showed up while scrolling, but i've found a small mistakes which was the reason for this. It was a really stupid one, i accidentally gave the death counter a class (which was also used by another div) and somehow this was the reason for a bug💀
+I've also changed the death-counter. Previously the numbers only showed up while scrolling, but i've found a small mistakes which was the reason for this. It was a really stupid one, i accidentally gave the death counter a class (which was also used by another div) and somehow this was the reason for a bug💀
 
 <img width="348" alt="Screenshot 2022-11-30 at 3 19 15 PM" src="https://user-images.githubusercontent.com/89772847/204819905-c3db09a7-a169-4b94-a16b-025afe052c24.png">
 
+and I have changed the code for when the second graph shows up on screen. The first code (in red background) is more for when you have multiple elements with the same gsap animation. 
+
+<img width="636" alt="Screenshot 2022-11-30 at 4 30 37 PM" src="https://user-images.githubusercontent.com/89772847/204839821-f0085fd2-89fd-4254-baa3-adf6f5cbddce.png">
 
 
