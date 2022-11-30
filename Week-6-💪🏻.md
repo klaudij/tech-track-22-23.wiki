@@ -16,3 +16,9 @@ Today i worked on my read.me (An instructions to download, run and deploy my app
 
 ## Wednesday
 Today i worked on my Wiki, making sure everything is complete etc.
+
+I ended up removing the sword svg because it my the site a little buggy when you reload.
+
+sword svg:
+
+<img width="91" alt="Screenshot 2022-11-30 at 11 30 05 AM" src="https://user-images.githubusercontent.com/89772847/204773083-a7cd92a0-3b52-4ca3-9141-3fb18526c338.png">
