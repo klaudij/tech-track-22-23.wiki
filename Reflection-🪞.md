@@ -1,13 +1,13 @@
-First things first, it may sound a bit cliche but i truly did learn a lot during the tech-track. At the beginning my javascript wasn't really at it's best, it has been a while since i've even seen javascript. But during the course, especially the first couple weeks, i've been refreshing my memories and practicing a lot using courses recommended on the tech-track github. Throughout the course i've been working with new libraries, like D3 and Greensock
-The guest lectures were also intresting to see
+First things first, it may sound a bit cliche but i truly did learn a lot during the tech-track. At the beginning my javascript wasn't really at it's best, it has been a while since i've even seen javascript. But during the course, especially the first couple weeks, i've been refreshing my memories and practicing a lot using courses recommended on the tech-track github. 
 
-
+What I'm most proud of is myself for making something cool like this. This is my first time transforming and cleaning data on my own, so this is definitely something im proud of. 
+Also the visualisation came out the way i wanted 
 
 What i would do differently next time is try using more modules. I did try to do it, but some things ended up not working so i let it be the way it is now. And rearrange my Wiki in a different way. 
 
 
 
-There are also a couple of things iv'e learned from my data visualization. One of them is the total deaths throughout out the show, i knew there were a lot but not the exact numbers. The other one is, who has the most kills in the series. I thought it was the white walkers since they were on a killing spree the entire show, but it's Drogon (One of Daenerys dragons aka the one who outlived her).
+There are also a couple of things iv'e learned from my data visualistion. One of them is the total deaths throughout out the show, i knew there were a lot but not the exact numbers. The other one is, who has the most kills in the series. I thought it was the white walkers since they were on a killing spree the entire show, but it's Drogon (One of Daenerys dragons aka the one who outlived her).
 
 And what is also fun to see are the icons, because of the colours it's somehow easier to see who has died. For example the picture below, i know exactly what scene it is. So to me that's kinda cool.
 
