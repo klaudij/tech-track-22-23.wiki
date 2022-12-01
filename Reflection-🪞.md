@@ -1,7 +1,7 @@
 First things first, it may sound a bit cliche but i truly did learn a lot during the tech-track. At the beginning my javascript wasn't really at it's best, it has been a while since i've even seen javascript. But during the course, especially the first couple weeks, i've been refreshing my memories and practicing a lot using courses recommended on the tech-track github. 
 
-What I'm most proud of is myself for making something cool like this. This is my first time transforming and cleaning data on my own, so this is definitely something im proud of. 
-Also the visualisation came out the way i wanted 
+What I'm most proud of is myself for making something cool like this. This is my first time transforming and cleaning data on my own, so this is definitely something im proud of. I've worked with fetching data/api and cleaning data before, but it felt like i didn't know what i was doing because it was my first time doing it. So now when i look back at my code, i know what i've been doing.
+Also the visualisation came out the way i wanted. I thought at first that it was going to be really complex but it wasn't.
 
 What i would do differently next time is try using more modules. I did try to do it, but some things ended up not working so i let it be the way it is now. And rearrange my Wiki in a different way. 
 
