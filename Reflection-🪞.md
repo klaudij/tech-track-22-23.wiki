@@ -1,4 +1,5 @@
-First things first, it may sound a bit cliche but i truly did learn a lot during the tech-track. At the beginning my javascript wasn't really at it's best, it has been a while since i've even seen javascript. But during the course, especially the first couple weeks, i've been refreshing my memories and practicing a lot using courses recommended on the tech-track github.
+First things first, it may sound a bit cliche but i truly did learn a lot during the tech-track. At the beginning my javascript wasn't really at it's best, it has been a while since i've even seen javascript. But during the course, especially the first couple weeks, i've been refreshing my memories and practicing a lot using courses recommended on the tech-track github. Throughout the course i've been working with new libraries, like D3 and Greensock
+The guest lectures were also intresting to see
 
 
 
