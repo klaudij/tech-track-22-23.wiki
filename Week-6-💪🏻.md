@@ -38,3 +38,6 @@ and I have changed the code for when the second graph shows up on screen. The fi
 <img width="636" alt="Screenshot 2022-11-30 at 4 30 37 PM" src="https://user-images.githubusercontent.com/89772847/204839821-f0085fd2-89fd-4254-baa3-adf6f5cbddce.png">
 
 
+## Thursday
+Today i finished my project, some finishing touches and making sure everything worked as it should. And finished my reflection !
+
